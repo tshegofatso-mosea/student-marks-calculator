@@ -6,7 +6,7 @@ A simple Python program that calculates a student's average mark and saves the r
 - Takes student name and 3 marks
 - Calculates average
 - Shows PASS / FAIL
-- Saves result to results.txt
+- Saves result to results
 
 ## How to run
 1. Make sure Python is installed
